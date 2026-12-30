@@ -413,3 +413,4 @@ body.locked{ overflow:hidden; }
 .banner.loading{ background:#f4f6fb; border-color:#d8deea; color:#42506b; }
 .banner.warn{ background:#fdecec; border-color:#f0b5b5; color:#8a1f1f; }
 .banner.warn button{ border-color:#d98b8b; color:#8a1f1f; background:#fff; }
+#toolsBtn, #toolsMenu { display: none !important; }
