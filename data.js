@@ -45,14 +45,14 @@ const SAEEDY_DATA = {
       "icon": "sandwich",
       "items": [
         { "name": "بطاطس", "price": 60 },
-        { "name": "بانيه", "price": 80 },
-        { "name": "ستربس", "price": 100 },
-        { "name": "شاورما فراخ", "price": 90 },
-        { "name": "شيش طاووق", "price": 90 },
-        { "name": "كرسي", "price": 110 },
-        { "name": "سوبر كرانشي", "price": 110 },
-        { "name": "شاورما لحمة", "price": 130 },
-        { "name": "كفتة", "price": 100 }
+        { "name": "بانيه", "price": 60 },
+        { "name": "ستربس", "price": 60 },
+        { "name": "شاورما فراخ", "price": 60 },
+        { "name": "شيش طاووق", "price": 60 },
+        { "name": "كرسي", "price": 60 },
+        { "name": "سوبر كرانشي", "price": 60 },
+        { "name": "شاورما لحمة", "price": 60 },
+        { "name": "كفتة", "price": 60 }
       ]
     },
     {
