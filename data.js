@@ -44,15 +44,15 @@ const SAEEDY_DATA = {
       "category": "السوري",
       "icon": "sandwich",
       "items": [
-        { "name": "بطاطس", "price": 60 },
+        { "name": "بطاطس", "price": 80 },
         { "name": "بانيه", "price": 80 },
-        { "name": "ستربس", "price": 100 },
-        { "name": "شاورما فراخ", "price": 90 },
-        { "name": "شيش طاووق", "price": 90 },
-        { "name": "كرسي", "price": 110 },
-        { "name": "سوبر كرانشي", "price": 110 },
-        { "name": "شاورما لحمة", "price": 130 },
-        { "name": "كفتة", "price": 100 }
+        { "name": "ستربس", "price": 80 },
+        { "name": "شاورما فراخ", "price": 80 },
+        { "name": "شيش طاووق", "price": 80 },
+        { "name": "كرسي", "price": 80 },
+        { "name": "سوبر كرانشي", "price": 80 },
+        { "name": "شاورما لحمة", "price": 80 },
+        { "name": "كفتة", "price": 80 }
       ]
     },
     {
