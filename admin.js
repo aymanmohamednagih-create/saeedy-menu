@@ -1379,5 +1379,6 @@ function init(){
     try { downloadData(); toast('نزل الملف تاني'); } catch(e){ toast('مش عارف أعمل الملف'); }
   });
 })();
+showPublishOk=function(){try{lsDel(DKEY);draft=null;hideDraft()}catch(e){}toast('  تم التغيير بنجاح')};
 
 init();
