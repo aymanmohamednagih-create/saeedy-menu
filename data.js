@@ -22,7 +22,7 @@ const SAEEDY_DATA = {
   "aboutQuoteBy": "مطعم الصعيدي",
   "stats": [
     { "number": "12", "label": "قسم في المنيو" },
-    { "number": "123", "label": "صنف" },
+    { "number": "124", "label": "صنف" },
     { "number": "2", "label": "فرعين" }
   ],
   "features": [
@@ -44,6 +44,7 @@ const SAEEDY_DATA = {
       "category": "السوري",
       "icon": "sandwich",
       "items": [
+        { "name": "بطاطس", "price": 50 },
         { "name": "بانيه", "price": 80 },
         { "name": "ستربس", "price": 100 },
         { "name": "شاورما فراخ", "price": 90 },
