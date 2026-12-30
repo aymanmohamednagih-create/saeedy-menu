@@ -53,7 +53,7 @@ const SAEEDY_DATA = {
         { "name": "سوبر كرانشي", "price": 110 },
         { "name": "شاورما لحمة", "price": 130 },
         { "name": "كفتة", "price": 100 },
-        { "name": "بتنجان", "price": "‎100 / 50" }
+        { "name": "بتنجان", "price": 50 }
       ]
     },
     {
