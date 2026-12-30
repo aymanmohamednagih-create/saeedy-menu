@@ -1380,5 +1380,6 @@ function init(){
   });
 })();
 showPublishOk=function(){try{lsDel(DKEY);draft=null;hideDraft()}catch(e){}toast('  تم التغيير بنجاح')};
+var LIVE_URL = 'https://aymanmohamednagih-create.github.io/saeedy-menu/data.js';
 
 init();
