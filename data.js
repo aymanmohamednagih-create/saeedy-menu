@@ -22,7 +22,7 @@ const SAEEDY_DATA = {
   "aboutQuoteBy": "مطعم الصعيدي",
   "stats": [
     { "number": "12", "label": "قسم في المنيو" },
-    { "number": "124", "label": "صنف" },
+    { "number": "125", "label": "صنف" },
     { "number": "2", "label": "فرعين" }
   ],
   "features": [
@@ -52,7 +52,8 @@ const SAEEDY_DATA = {
         { "name": "كرسي", "price": 110 },
         { "name": "سوبر كرانشي", "price": 110 },
         { "name": "شاورما لحمة", "price": 130 },
-        { "name": "كفتة", "price": 100 }
+        { "name": "كفتة", "price": 100 },
+        { "name": "بتنجان", "price": "‎100 / 50" }
       ]
     },
     {
