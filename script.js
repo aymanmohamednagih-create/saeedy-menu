@@ -923,5 +923,6 @@
   setInert(true);
   render();
 })();
+if('scrollRestoration'in history)history.scrollRestoration='manual';addEventListener('load',function(){scrollTo(0,0)});
 
   
