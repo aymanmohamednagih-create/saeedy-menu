@@ -414,3 +414,10 @@ body.locked{ overflow:hidden; }
 .banner.warn{ background:#fdecec; border-color:#f0b5b5; color:#8a1f1f; }
 .banner.warn button{ border-color:#d98b8b; color:#8a1f1f; background:#fff; }
 #toolsBtn, #toolsMenu { display: none !important; }
+
+.footer-credit{display:flex;align-items:center;justify-content:center;gap:14px}
+.footer-credit::before,.footer-credit::after{content:"";width:80px;height:2px;border-radius:2px;animation:creditBlink 2.4s ease-in-out infinite}
+.footer-credit::before{background:linear-gradient(to left,rgba(255,255,255,0),#fff)}
+.footer-credit::after{background:linear-gradient(to right,rgba(255,255,255,0),#fff)}
+@keyframes creditBlink{0%,100%{opacity:.15;filter:none}50%{opacity:1;filter:drop-shadow(0 0 6px rgba(255,255,255,.9))}}
+
